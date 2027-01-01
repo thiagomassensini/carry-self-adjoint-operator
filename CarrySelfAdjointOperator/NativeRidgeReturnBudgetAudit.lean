@@ -1,0 +1,10 @@
+import CarrySelfAdjointOperator.NativeRidgeReturnBudget
+
+namespace CarrySelfAdjointOperator
+
+#print axioms hankel_psd_of_ridge_tests
+#print axioms ridgeParity_energy
+#print axioms canonicalHankelPair_posDef_of_ridgeReturnBudget
+#print axioms ridgeReturnBudget_iff_canonicalHankelPair_posDef
+
+end CarrySelfAdjointOperator
