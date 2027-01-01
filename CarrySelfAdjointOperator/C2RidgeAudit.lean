@@ -1,0 +1,16 @@
+import CarrySelfAdjointOperator.C2RidgeLowOrders
+
+namespace CarrySelfAdjointOperator
+
+#print axioms c2CrossedLower_exact
+#print axioms c2CrossedLower_dominates
+#print axioms c2CrossedLower_bounds
+#print axioms c2FullPairing_limit
+#print axioms c2CrossedLower_limit
+#print axioms c2RidgeTest_implies_regularized_sign
+#print axioms c2CrossedLower_eventually_pos_of_prefix
+#print axioms c2RidgeTests_iff_physical
+#print axioms c2CrossedLower_first_two
+#print axioms c2RidgeTests_from_three_iff_physical
+
+end CarrySelfAdjointOperator
