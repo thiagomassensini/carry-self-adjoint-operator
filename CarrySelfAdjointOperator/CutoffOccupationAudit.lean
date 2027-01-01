@@ -1,0 +1,41 @@
+import CarrySelfAdjointOperator.C2CutoffOccupation
+import CarrySelfAdjointOperator.DeterminantCutoffOccupation
+
+namespace CarrySelfAdjointOperator
+
+#print axioms occupationQuartic_recombine
+#print axioms occupationCurvature_readout
+#print axioms occupationCurvature_bound
+#print axioms occupationQuartic_flux
+#print axioms occupationQuartic_flux_sectors
+#print axioms occupationLower_le_full
+#print axioms occupationMargin_sign
+#print axioms occupation_transport_abs
+#print axioms occupationMargin_transport
+#print axioms occupationLower_transport
+#print axioms occupation_geometric_decay
+#print axioms occupation_invariance_not_contraction
+#print axioms det_occupation_expansion
+#print axioms occupationRows_rankOne_zero
+#print axioms det_rankOne_affine
+#print axioms det_occupation_cutoff_flux
+#print axioms det_occupation_quartic
+#print axioms det_occupation_weighted_flux
+#print axioms det_occupation_weighted_quartic
+#print axioms occupationCoefficient_four
+#print axioms det_occupation_cutoff_cubic
+#print axioms c2Occupation_recombine
+#print axioms c2OccupationMultiple_bound
+#print axioms c2OccupationLower_bounds
+#print axioms c2Occupation_flux
+#print axioms c2Occupation_flux_crossed
+#print axioms c2OccupationLower_eq_full_sub_positivePart
+#print axioms c2OccupationLower_transport_iff
+#print axioms c2OccupationLower_transport
+#print axioms c2OccupationLower_limit
+#print axioms c2RidgeTest_implies_occupation
+#print axioms c2OccupationRidgeTest_implies_regularized_sign
+#print axioms c2OccupationRidgeTests_iff_physical
+#print axioms c2OccupationRidgeTests_from_three_iff_physical
+
+end CarrySelfAdjointOperator
